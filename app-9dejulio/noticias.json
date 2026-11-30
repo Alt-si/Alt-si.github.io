@@ -1,7 +1,47 @@
 {
- "actualizado": "2026-11-30T00:09:45Z",
+ "actualizado": "2026-11-30T21:27:25Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9940,
+   "titulo": "Se conoce el listado de beneficiarios aptos para el sorteo de lotes municipales",
+   "fecha": "30/11/26",
+   "imagen": "noticias-img/9940.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9940",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/20e865810730ec665b015c13736077ddLISTADO LOTES.jpeg"
+  },
+  {
+   "id": 9939,
+   "titulo": "Inscripción abierta para los fondos de becas reintegrables (fobere)",
+   "fecha": "30/11/26",
+   "imagen": "noticias-img/9939.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9939",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0ddacc22cc57bd9e659f9aeb10d9d410fobere.jpeg"
+  },
+  {
+   "id": 9938,
+   "titulo": "El taller de arte colorines realizó su exposición anual en el museo",
+   "fecha": "29/11/26",
+   "imagen": "noticias-img/9938.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9938",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0b021e94c18b1e1e2e075d058d55f802taller colorines (1).jpeg"
+  },
+  {
+   "id": 9937,
+   "titulo": "Ya se puede solicitar el uso del nuevo espacio de coworking y networking",
+   "fecha": "30/11/26",
+   "imagen": "noticias-img/9937.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9937",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/4badbe8c750d2a239d3d43f02d56bcd7coworking.jpeg"
+  },
+  {
+   "id": 9936,
+   "titulo": "Continúan los operativos de control y prevención vial",
+   "fecha": "30/11/26",
+   "imagen": "noticias-img/9936.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9936",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/63779b35fa36a4aecf1035849532ebcaoperativos (1).jpeg"
+  },
   {
    "id": 9935,
    "titulo": "Gentile logró el respaldo para avanzar con la limpieza del canal el cardizal",
@@ -57,46 +97,6 @@
    "imagen": "noticias-img/9929.jpg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9929",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/caf59b2490e2056790bab3381a7afcab4-BACHEO.jpg"
-  },
-  {
-   "id": 9928,
-   "titulo": "El teatro municipal prepara una noche de monólogos con entrada gratuita",
-   "fecha": "26/11/26",
-   "imagen": "noticias-img/9928.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9928",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/a9039f572471d9b66b1924ae2824cf71teatro (1).jpeg"
-  },
-  {
-   "id": 9927,
-   "titulo": "Más de 100 artistas le pondrán música al cierre del año",
-   "fecha": "26/11/26",
-   "imagen": "http://www.9dejulio.gov.ar/images/uploads/bbc38ad456ab407a0c2696db2643491borquesta fin de año.png",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9927",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/bbc38ad456ab407a0c2696db2643491borquesta fin de año.png"
-  },
-  {
-   "id": 9926,
-   "titulo": "Se dio el cierre al ciclo 2026 de “museo a las escuelas”",
-   "fecha": "25/11/26",
-   "imagen": "noticias-img/9926.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9926",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/90043e3fc9cca97148651b50b1f48c02museo a las escuelas cierre (1).jpeg"
-  },
-  {
-   "id": 9925,
-   "titulo": "La universidad popular realizará el cierre de talleres y una muestra de trabajos",
-   "fecha": "25/11/26",
-   "imagen": "noticias-img/9925.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9925",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/1ec2d8cafb2bae4914cc39226232b1d8cierre up.jpeg"
-  },
-  {
-   "id": 9924,
-   "titulo": "Exposición anual de dibujo, pintura y mosaico",
-   "fecha": "25/11/26",
-   "imagen": "noticias-img/9924.jpg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9924",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/fc020333d57ff0beadd3cff6578aeb19muestra anual (1).jpg"
   }
  ]
 }
