@@ -1,7 +1,47 @@
 {
- "actualizado": "2026-11-30T21:27:25Z",
+ "actualizado": "2026-12-02T08:59:31Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9945,
+   "titulo": "El árbol navideño se encenderá con un concierto de más de 60 músicos",
+   "fecha": "1/12/26",
+   "imagen": "noticias-img/9945.png",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9945",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/30aa8068349f5e7c646e3c32a6a4dbffarbolito.PNG"
+  },
+  {
+   "id": 9944,
+   "titulo": "360 alumnos recibieron sus diplomas en el cierre de año de la up",
+   "fecha": "1/12/26",
+   "imagen": "noticias-img/9944.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9944",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/56ad1d75cb0e6d01377fdf05f698ee9acierre up (1).jpeg"
+  },
+  {
+   "id": 9943,
+   "titulo": "Se promueve la prevención y el testeo gratuito",
+   "fecha": "1/12/26",
+   "imagen": "noticias-img/9943.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9943",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/169228b22d11676ca39826a419b08049VIH.jpeg"
+  },
+  {
+   "id": 9942,
+   "titulo": "ALUMNOS DE LA EP N.º 52 VISITARON EL CAPS ALBORADA",
+   "fecha": "1/12/26",
+   "imagen": "noticias-img/9942.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9942",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e2b1a01e6fab010b97fb744f7ed373favisita caps (1).jpeg"
+  },
+  {
+   "id": 9941,
+   "titulo": "Listado de postulantes aptos para el sorteo de lotes municipales: aclaraciones importantes",
+   "fecha": "1/12/26",
+   "imagen": "noticias-img/9941.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9941",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/945a3281819222ccc9ef86cfb9a78bf8LISTADO LOTES.jpeg"
+  },
   {
    "id": 9940,
    "titulo": "Se conoce el listado de beneficiarios aptos para el sorteo de lotes municipales",
@@ -57,46 +97,6 @@
    "imagen": "noticias-img/9934.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9934",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/bc4f6bbf18ae4e4d4a61c6f7b2579831IMG5368.jpeg"
-  },
-  {
-   "id": 9933,
-   "titulo": "Alumnos de la técnica 2 recibieron una mención especial en la final nacional de samsung",
-   "fecha": "27/11/26",
-   "imagen": "noticias-img/9933.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9933",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/1f055089a4cc129a602d578f65764a3falumnos (2).jpeg"
-  },
-  {
-   "id": 9932,
-   "titulo": "Nueve de julio mostró su sistema de gestión de flota en un encuentro nacional de innovación",
-   "fecha": "27/11/26",
-   "imagen": "http://www.9dejulio.gov.ar/images/uploads/4d4de60395a81d8120b657e0a44a3fdbgestión de flota (1).jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9932",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/4d4de60395a81d8120b657e0a44a3fdbgestión de flota (1).jpeg"
-  },
-  {
-   "id": 9931,
-   "titulo": "La intendente recibió al boxeador kevin zárate antes de su viaje a inglaterra",
-   "fecha": "26/11/26",
-   "imagen": "http://www.9dejulio.gov.ar/images/uploads/046b737348f537787cd5b998ddd96d7eZárate.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9931",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/046b737348f537787cd5b998ddd96d7eZárate.jpeg"
-  },
-  {
-   "id": 9930,
-   "titulo": "Actividades municipales e importantes gestiones de acompañamiento",
-   "fecha": "26/11/26",
-   "imagen": "noticias-img/9930.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9930",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/1c556da42f6e6ecf01ffb30038d0ac00violencia (2).jpeg"
-  },
-  {
-   "id": 9929,
-   "titulo": "Se ejecutan numerosas obras de bacheo",
-   "fecha": "26/11/26",
-   "imagen": "noticias-img/9929.jpg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9929",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/caf59b2490e2056790bab3381a7afcab4-BACHEO.jpg"
   }
  ]
 }
