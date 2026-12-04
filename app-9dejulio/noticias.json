@@ -1,7 +1,23 @@
 {
- "actualizado": "2026-12-03T11:31:41Z",
+ "actualizado": "2026-12-04T07:53:45Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9949,
+   "titulo": "Comunicado oficial - establecimiento 4 de copas",
+   "fecha": "3/12/26",
+   "imagen": "noticias-img/9949.jpg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9949",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/514d835480917356dff4f7d5c260fc91MUNICIPALIDAD20-800x600.jpg"
+  },
+  {
+   "id": 9948,
+   "titulo": "El arte se despide con una propuesta colectiva en la terminal de ómnibus",
+   "fecha": "3/12/26",
+   "imagen": "noticias-img/9948.png",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9948",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/bce3e6bc068ea4b5595f7d61531e63b9cierre expo arte.png"
+  },
   {
    "id": 9947,
    "titulo": "Inspección positiva del módulo de seguridad de el provincial",
@@ -81,22 +97,6 @@
    "imagen": "noticias-img/9938.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9938",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0b021e94c18b1e1e2e075d058d55f802taller colorines (1).jpeg"
-  },
-  {
-   "id": 9937,
-   "titulo": "Ya se puede solicitar el uso del nuevo espacio de coworking y networking",
-   "fecha": "30/11/26",
-   "imagen": "noticias-img/9937.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9937",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/4badbe8c750d2a239d3d43f02d56bcd7coworking.jpeg"
-  },
-  {
-   "id": 9936,
-   "titulo": "Continúan los operativos de control y prevención vial",
-   "fecha": "30/11/26",
-   "imagen": "noticias-img/9936.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9936",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/63779b35fa36a4aecf1035849532ebcaoperativos (1).jpeg"
   }
  ]
 }
