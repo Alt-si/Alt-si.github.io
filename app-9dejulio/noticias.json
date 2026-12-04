@@ -1,7 +1,55 @@
 {
- "actualizado": "2026-12-04T07:53:45Z",
+ "actualizado": "2026-12-04T16:58:49Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9955,
+   "titulo": "Servicios públicos: cómo funcionará la recolección durante los feriados",
+   "fecha": "4/12/26",
+   "imagen": "noticias-img/9955.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9955",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/40eadbe40c06b2abd342566aea727e98R 1.jpeg"
+  },
+  {
+   "id": 9954,
+   "titulo": "Trabajos de mejora en calles de ciudad nueva",
+   "fecha": "4/12/26",
+   "imagen": "noticias-img/9954.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9954",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e0bfc688dde0c1e316556f0d3a5359b3calles ciudad nueva (1).jpeg"
+  },
+  {
+   "id": 9953,
+   "titulo": "Tareas de limpieza en la plaza del barrio tres lagunas",
+   "fecha": "4/12/26",
+   "imagen": "noticias-img/9953.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9953",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0e2960cc50af9f14b90eaba2dc1318ebplaza tres lagunas (1).jpeg"
+  },
+  {
+   "id": 9952,
+   "titulo": "Nueve de julio sumará una diplomatura en tecnologías agropecuarias",
+   "fecha": "4/12/26",
+   "imagen": "noticias-img/9952.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9952",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/2dc9b4fd5b0aebbc5dc0771571d43058PUENTES CIERRE Y ANUNCIO 3.jpeg"
+  },
+  {
+   "id": 9951,
+   "titulo": "“tres generaciones cantan”: encuentro coral en el salón blanco municipal",
+   "fecha": "3/12/26",
+   "imagen": "noticias-img/9951.png",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9951",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/98989e94f605b2f10dd2ae49879286a6tres generaciones cantan.PNG"
+  },
+  {
+   "id": 9950,
+   "titulo": "Nueve de julio completó su primer año en el programa muna de unicef",
+   "fecha": "4/12/26",
+   "imagen": "noticias-img/9950.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9950",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/b8ba296160d050a4460fd80112af9502muna (1).jpeg"
+  },
   {
    "id": 9949,
    "titulo": "Comunicado oficial - establecimiento 4 de copas",
@@ -49,54 +97,6 @@
    "imagen": "noticias-img/9944.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9944",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/56ad1d75cb0e6d01377fdf05f698ee9acierre up (1).jpeg"
-  },
-  {
-   "id": 9943,
-   "titulo": "Se promueve la prevención y el testeo gratuito",
-   "fecha": "1/12/26",
-   "imagen": "noticias-img/9943.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9943",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/169228b22d11676ca39826a419b08049VIH.jpeg"
-  },
-  {
-   "id": 9942,
-   "titulo": "ALUMNOS DE LA EP N.º 52 VISITARON EL CAPS ALBORADA",
-   "fecha": "1/12/26",
-   "imagen": "noticias-img/9942.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9942",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e2b1a01e6fab010b97fb744f7ed373favisita caps (1).jpeg"
-  },
-  {
-   "id": 9941,
-   "titulo": "Listado de postulantes aptos para el sorteo de lotes municipales: aclaraciones importantes",
-   "fecha": "1/12/26",
-   "imagen": "noticias-img/9941.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9941",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/945a3281819222ccc9ef86cfb9a78bf8LISTADO LOTES.jpeg"
-  },
-  {
-   "id": 9940,
-   "titulo": "Se conoce el listado de beneficiarios aptos para el sorteo de lotes municipales",
-   "fecha": "30/11/26",
-   "imagen": "noticias-img/9940.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9940",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/20e865810730ec665b015c13736077ddLISTADO LOTES.jpeg"
-  },
-  {
-   "id": 9939,
-   "titulo": "Inscripción abierta para los fondos de becas reintegrables (fobere)",
-   "fecha": "30/11/26",
-   "imagen": "noticias-img/9939.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9939",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0ddacc22cc57bd9e659f9aeb10d9d410fobere.jpeg"
-  },
-  {
-   "id": 9938,
-   "titulo": "El taller de arte colorines realizó su exposición anual en el museo",
-   "fecha": "29/11/26",
-   "imagen": "noticias-img/9938.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9938",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0b021e94c18b1e1e2e075d058d55f802taller colorines (1).jpeg"
   }
  ]
 }
