@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-12-09T16:37:21Z",
+ "actualizado": "2026-12-11T00:07:45Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9962,
+   "titulo": "Se insta a los vecinos a mantener sus terrenos limpios y desmalezados",
+   "fecha": "10/12/26",
+   "imagen": "noticias-img/9962.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9962",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/018ac6b49409446d82aa87d71291d6a3WhatsApp Image 2026-12-10 at 09.59.15 (1).jpeg"
+  },
+  {
+   "id": 9961,
+   "titulo": "Vencimientos de las tasas correspondientes a diciembre",
+   "fecha": "10/12/26",
+   "imagen": "noticias-img/9961.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9961",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/ac713d4654fc2e796ea8a4afb6764b3fvencimientos diciembre.jpeg"
+  },
+  {
+   "id": 9960,
+   "titulo": "Modificación en el cronograma de recolección de reciclado",
+   "fecha": "10/12/26",
+   "imagen": "noticias-img/9960.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9960",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/6213e0599899db7b9a150924986ec43ccambios reciclables.jpeg"
+  },
   {
    "id": 9959,
    "titulo": "El cdi cerró su ciclo lectivo 2026",
@@ -73,30 +97,6 @@
    "imagen": "noticias-img/9951.png",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9951",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/98989e94f605b2f10dd2ae49879286a6tres generaciones cantan.PNG"
-  },
-  {
-   "id": 9950,
-   "titulo": "Nueve de julio completó su primer año en el programa muna de unicef",
-   "fecha": "4/12/26",
-   "imagen": "noticias-img/9950.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9950",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/b8ba296160d050a4460fd80112af9502muna (1).jpeg"
-  },
-  {
-   "id": 9949,
-   "titulo": "Comunicado oficial - establecimiento 4 de copas",
-   "fecha": "3/12/26",
-   "imagen": "noticias-img/9949.jpg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9949",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/514d835480917356dff4f7d5c260fc91MUNICIPALIDAD20-800x600.jpg"
-  },
-  {
-   "id": 9948,
-   "titulo": "El arte se despide con una propuesta colectiva en la terminal de ómnibus",
-   "fecha": "3/12/26",
-   "imagen": "noticias-img/9948.png",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9948",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/bce3e6bc068ea4b5595f7d61531e63b9cierre expo arte.png"
   }
  ]
 }
