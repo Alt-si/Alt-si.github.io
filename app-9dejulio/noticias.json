@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-12-11T00:07:45Z",
+ "actualizado": "2026-12-11T15:00:21Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9965,
+   "titulo": "Más de 100 artistas le pondrán música al cierre del año",
+   "fecha": "11/12/26",
+   "imagen": "http://www.9dejulio.gov.ar/images/uploads/467ebcc2133fd909878b883103391c85orquesta fin de año.png",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9965",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/467ebcc2133fd909878b883103391c85orquesta fin de año.png"
+  },
+  {
+   "id": 9964,
+   "titulo": "La oficina de guías informa sobre una interrupción del servicio",
+   "fecha": "11/12/26",
+   "imagen": "noticias-img/9964.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9964",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/f5bfc406076fb46869f4a1162709cd4dguias.jpeg"
+  },
+  {
+   "id": 9963,
+   "titulo": "La escuela municipal de artes y oficios de dudignac cerró el año",
+   "fecha": "11/12/26",
+   "imagen": "noticias-img/9963.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9963",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/a7365a474df85733f4353ca3e56e4b58cierre artes y oficios dudignac (6).jpeg"
+  },
   {
    "id": 9962,
    "titulo": "Se insta a los vecinos a mantener sus terrenos limpios y desmalezados",
@@ -73,30 +97,6 @@
    "imagen": "noticias-img/9954.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9954",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e0bfc688dde0c1e316556f0d3a5359b3calles ciudad nueva (1).jpeg"
-  },
-  {
-   "id": 9953,
-   "titulo": "Tareas de limpieza en la plaza del barrio tres lagunas",
-   "fecha": "4/12/26",
-   "imagen": "noticias-img/9953.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9953",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0e2960cc50af9f14b90eaba2dc1318ebplaza tres lagunas (1).jpeg"
-  },
-  {
-   "id": 9952,
-   "titulo": "Nueve de julio sumará una diplomatura en tecnologías agropecuarias",
-   "fecha": "4/12/26",
-   "imagen": "noticias-img/9952.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9952",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/2dc9b4fd5b0aebbc5dc0771571d43058PUENTES CIERRE Y ANUNCIO 3.jpeg"
-  },
-  {
-   "id": 9951,
-   "titulo": "“tres generaciones cantan”: encuentro coral en el salón blanco municipal",
-   "fecha": "3/12/26",
-   "imagen": "noticias-img/9951.png",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9951",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/98989e94f605b2f10dd2ae49879286a6tres generaciones cantan.PNG"
   }
  ]
 }
