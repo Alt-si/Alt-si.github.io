@@ -1,7 +1,39 @@
 {
- "actualizado": "2026-12-11T15:00:21Z",
+ "actualizado": "2026-12-14T22:33:46Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9969,
+   "titulo": "Más de 100 artistas participaron del concierto de cierre de la orquesta 9 de julio",
+   "fecha": "14/12/26",
+   "imagen": "noticias-img/9969.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9969",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/2b82c031ab52a8f78d18bca941ecdfefconcierto (2).jpeg"
+  },
+  {
+   "id": 9968,
+   "titulo": "Prohibición de pirotecnia sonora",
+   "fecha": "14/12/26",
+   "imagen": "noticias-img/9968.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9968",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/d6a28d8c6a2758cd85aaa69f825af0e9pirotecnia.jpeg"
+  },
+  {
+   "id": 9967,
+   "titulo": "Cena a la canasta para despedir el año junto a los adultos mayores",
+   "fecha": "14/12/26",
+   "imagen": "noticias-img/9967.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9967",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/4449b36a8ed4c24cade8f5194b55f86bcena.jpeg"
+  },
+  {
+   "id": 9966,
+   "titulo": "Muestra del taller de arte inclusivo 2026",
+   "fecha": "14/12/26",
+   "imagen": "noticias-img/9966.png",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9966",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/bbe174351c8b24f7cc3236ffef8076e0arte inclusivo.png"
+  },
   {
    "id": 9965,
    "titulo": "Más de 100 artistas le pondrán música al cierre del año",
@@ -65,38 +97,6 @@
    "imagen": "noticias-img/9958.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9958",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/114f0d8953d3e7d56c0e681ee5c2004bbarrio la esmeralda (1).jpeg"
-  },
-  {
-   "id": 9957,
-   "titulo": "La omic advierte sobre los reclamos de deuda y recuerda los derechos de los consumidores",
-   "fecha": "9/12/26",
-   "imagen": "noticias-img/9957.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9957",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0b488bfdec645e07e85914ee37ab735domic.jpeg"
-  },
-  {
-   "id": 9956,
-   "titulo": "Festival de compras y encendido del árbol navideño",
-   "fecha": "9/12/26",
-   "imagen": "noticias-img/9956.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9956",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/d91da807f198c9575db214cd65463a81festival y artbol (2).jpeg"
-  },
-  {
-   "id": 9955,
-   "titulo": "Servicios públicos: cómo funcionará la recolección durante los feriados",
-   "fecha": "4/12/26",
-   "imagen": "noticias-img/9955.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9955",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/40eadbe40c06b2abd342566aea727e98R 1.jpeg"
-  },
-  {
-   "id": 9954,
-   "titulo": "Trabajos de mejora en calles de ciudad nueva",
-   "fecha": "4/12/26",
-   "imagen": "noticias-img/9954.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9954",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e0bfc688dde0c1e316556f0d3a5359b3calles ciudad nueva (1).jpeg"
   }
  ]
 }
