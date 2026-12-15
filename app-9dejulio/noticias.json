@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-12-14T22:33:46Z",
+ "actualizado": "2026-12-15T16:47:37Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9972,
+   "titulo": "La municipalidad habilitó un formulario digital para realizar reclamos bromatológicos",
+   "fecha": "15/12/26",
+   "imagen": "http://www.9dejulio.gov.ar/images/uploads/fc83e013720d791ef46d8ad0845e6953reclamos bromatología.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9972",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/fc83e013720d791ef46d8ad0845e6953reclamos bromatología.jpeg"
+  },
+  {
+   "id": 9971,
+   "titulo": "Avanzan los trabajos de reparación de ochavas",
+   "fecha": "15/12/26",
+   "imagen": "noticias-img/9971.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9971",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/8da2b86a7bc068ec41138e3cf3bac610Ochavas 2.jpeg"
+  },
+  {
+   "id": 9970,
+   "titulo": "Navidad solidaria: entrega de juguetes en el caps sabin",
+   "fecha": "15/12/26",
+   "imagen": "noticias-img/9970.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9970",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/5b1b0af15fb84511efb46b5f2b86ca0cnavidad solidaria.jpeg"
+  },
   {
    "id": 9969,
    "titulo": "Más de 100 artistas participaron del concierto de cierre de la orquesta 9 de julio",
@@ -73,30 +97,6 @@
    "imagen": "noticias-img/9961.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9961",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/ac713d4654fc2e796ea8a4afb6764b3fvencimientos diciembre.jpeg"
-  },
-  {
-   "id": 9960,
-   "titulo": "Modificación en el cronograma de recolección de reciclado",
-   "fecha": "10/12/26",
-   "imagen": "noticias-img/9960.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9960",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/6213e0599899db7b9a150924986ec43ccambios reciclables.jpeg"
-  },
-  {
-   "id": 9959,
-   "titulo": "El cdi cerró su ciclo lectivo 2026",
-   "fecha": "9/12/26",
-   "imagen": "noticias-img/9959.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9959",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/6daaff734095cd6cff1cc4d3c5f52040cdi cierre (3).jpeg"
-  },
-  {
-   "id": 9958,
-   "titulo": "Mejoras en calles del barrio la esmeralda",
-   "fecha": "9/12/26",
-   "imagen": "noticias-img/9958.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9958",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/114f0d8953d3e7d56c0e681ee5c2004bbarrio la esmeralda (1).jpeg"
   }
  ]
 }
