@@ -1,7 +1,47 @@
 {
- "actualizado": "2026-12-15T16:47:37Z",
+ "actualizado": "2026-12-16T18:56:08Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9977,
+   "titulo": "Advierten por nuevas modalidades de fraudes telefónicos",
+   "fecha": "16/12/26",
+   "imagen": "noticias-img/9977.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9977",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/edfe444da86b2278281d3e2be203fac8estafas.jpeg"
+  },
+  {
+   "id": 9976,
+   "titulo": "Grata cena a la canasta con los adultos mayores",
+   "fecha": "16/12/26",
+   "imagen": "noticias-img/9976.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9976",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/fd392d2e37bbd8db8e2f85a47464c352CENA (1).jpeg"
+  },
+  {
+   "id": 9975,
+   "titulo": "Trabajos de bacheo en av. urquiza",
+   "fecha": "16/12/26",
+   "imagen": "noticias-img/9975.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9975",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/43680304d9566f0781845fdc030b48f0BACHEO URQUIZA.jpeg"
+  },
+  {
+   "id": 9974,
+   "titulo": "Intermitencias en el servicio de emergencias 911",
+   "fecha": "16/12/26",
+   "imagen": "noticias-img/9974.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9974",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/dfdce45b9e445412051176ecf8d1508d911.jpeg"
+  },
+  {
+   "id": 9973,
+   "titulo": "Acompañamiento municipal a instituciones de dudignac",
+   "fecha": "16/12/26",
+   "imagen": "noticias-img/9973.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9973",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/9f49811d4f339cdf02967c9e25f07339RELACIONES CON LA COMUNIDAD (2).jpeg"
+  },
   {
    "id": 9972,
    "titulo": "La municipalidad habilitó un formulario digital para realizar reclamos bromatológicos",
@@ -57,46 +97,6 @@
    "imagen": "noticias-img/9966.png",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9966",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/bbe174351c8b24f7cc3236ffef8076e0arte inclusivo.png"
-  },
-  {
-   "id": 9965,
-   "titulo": "Más de 100 artistas le pondrán música al cierre del año",
-   "fecha": "11/12/26",
-   "imagen": "http://www.9dejulio.gov.ar/images/uploads/467ebcc2133fd909878b883103391c85orquesta fin de año.png",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9965",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/467ebcc2133fd909878b883103391c85orquesta fin de año.png"
-  },
-  {
-   "id": 9964,
-   "titulo": "La oficina de guías informa sobre una interrupción del servicio",
-   "fecha": "11/12/26",
-   "imagen": "noticias-img/9964.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9964",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/f5bfc406076fb46869f4a1162709cd4dguias.jpeg"
-  },
-  {
-   "id": 9963,
-   "titulo": "La escuela municipal de artes y oficios de dudignac cerró el año",
-   "fecha": "11/12/26",
-   "imagen": "noticias-img/9963.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9963",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/a7365a474df85733f4353ca3e56e4b58cierre artes y oficios dudignac (6).jpeg"
-  },
-  {
-   "id": 9962,
-   "titulo": "Se insta a los vecinos a mantener sus terrenos limpios y desmalezados",
-   "fecha": "10/12/26",
-   "imagen": "noticias-img/9962.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9962",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/018ac6b49409446d82aa87d71291d6a3WhatsApp Image 2026-12-10 at 09.59.15 (1).jpeg"
-  },
-  {
-   "id": 9961,
-   "titulo": "Vencimientos de las tasas correspondientes a diciembre",
-   "fecha": "10/12/26",
-   "imagen": "noticias-img/9961.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9961",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/ac713d4654fc2e796ea8a4afb6764b3fvencimientos diciembre.jpeg"
   }
  ]
 }
