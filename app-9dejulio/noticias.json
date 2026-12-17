@@ -1,7 +1,15 @@
 {
- "actualizado": "2026-12-17T14:25:50Z",
+ "actualizado": "2026-12-17T19:44:57Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9983,
+   "titulo": "El taller inclusivo de artes plásticas cerró el año",
+   "fecha": "17/12/26",
+   "imagen": "noticias-img/9983.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9983",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/975868e5c7e18fc6932d19bda9b5eeectaller inclusivo cierre (5).jpeg"
+  },
   {
    "id": 9982,
    "titulo": "Se recuerda la vigencia de la ordenanza que establece multas y clausuras",
@@ -89,14 +97,6 @@
    "imagen": "http://www.9dejulio.gov.ar/images/uploads/fc83e013720d791ef46d8ad0845e6953reclamos bromatología.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9972",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/fc83e013720d791ef46d8ad0845e6953reclamos bromatología.jpeg"
-  },
-  {
-   "id": 9971,
-   "titulo": "Avanzan los trabajos de reparación de ochavas",
-   "fecha": "15/12/26",
-   "imagen": "noticias-img/9971.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9971",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/8da2b86a7bc068ec41138e3cf3bac610Ochavas 2.jpeg"
   }
  ]
 }
