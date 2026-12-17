@@ -1,7 +1,47 @@
 {
- "actualizado": "2026-12-17T07:16:53Z",
+ "actualizado": "2026-12-17T14:25:50Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9982,
+   "titulo": "Se recuerda la vigencia de la ordenanza que establece multas y clausuras",
+   "fecha": "17/12/26",
+   "imagen": "noticias-img/9982.jpg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9982",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/17b6b041eff3364dc60ea93c32d576b9fiestas privadas.jpg"
+  },
+  {
+   "id": 9981,
+   "titulo": "Jornada de fortalecimiento productivo y sanidad para productores tamberos y porcinos",
+   "fecha": "16/12/26",
+   "imagen": "noticias-img/9981.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9981",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/6c1e397ef18ea0a664be0069d8a1c6cajornada tambera.jpeg"
+  },
+  {
+   "id": 9980,
+   "titulo": "Cortes y desvíos de tránsito",
+   "fecha": "17/12/26",
+   "imagen": "http://www.9dejulio.gov.ar/images/uploads/7d2a438065dcddb978b83d24e05c5d92cortes de tránsito.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9980",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/7d2a438065dcddb978b83d24e05c5d92cortes de tránsito.jpeg"
+  },
+  {
+   "id": 9979,
+   "titulo": "Entrega de diplomas del centro de formación profesional n° 401",
+   "fecha": "17/12/26",
+   "imagen": "noticias-img/9979.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9979",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/1390763b2ae8c4c67d326535acfc441bdiplomas cfp (3).jpeg"
+  },
+  {
+   "id": 9978,
+   "titulo": "El provincial cerró el año con una jornada recreativa y de encuentro",
+   "fecha": "17/12/26",
+   "imagen": "http://www.9dejulio.gov.ar/images/uploads/68f18e20835d237cb0ecf77e0f1d4bf6cierre aeróbico (2).jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9978",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/68f18e20835d237cb0ecf77e0f1d4bf6cierre aeróbico (2).jpeg"
+  },
   {
    "id": 9977,
    "titulo": "Advierten por nuevas modalidades de fraudes telefónicos",
@@ -46,7 +86,7 @@
    "id": 9972,
    "titulo": "La municipalidad habilitó un formulario digital para realizar reclamos bromatológicos",
    "fecha": "15/12/26",
-   "imagen": "https://www.9dejulio.gov.ar/images/uploads/fc83e013720d791ef46d8ad0845e6953reclamos bromatología.jpeg",
+   "imagen": "http://www.9dejulio.gov.ar/images/uploads/fc83e013720d791ef46d8ad0845e6953reclamos bromatología.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9972",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/fc83e013720d791ef46d8ad0845e6953reclamos bromatología.jpeg"
   },
@@ -57,46 +97,6 @@
    "imagen": "noticias-img/9971.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9971",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/8da2b86a7bc068ec41138e3cf3bac610Ochavas 2.jpeg"
-  },
-  {
-   "id": 9970,
-   "titulo": "Navidad solidaria: entrega de juguetes en el caps sabin",
-   "fecha": "15/12/26",
-   "imagen": "noticias-img/9970.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9970",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/5b1b0af15fb84511efb46b5f2b86ca0cnavidad solidaria.jpeg"
-  },
-  {
-   "id": 9969,
-   "titulo": "Más de 100 artistas participaron del concierto de cierre de la orquesta 9 de julio",
-   "fecha": "14/12/26",
-   "imagen": "noticias-img/9969.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9969",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/2b82c031ab52a8f78d18bca941ecdfefconcierto (2).jpeg"
-  },
-  {
-   "id": 9968,
-   "titulo": "Prohibición de pirotecnia sonora",
-   "fecha": "14/12/26",
-   "imagen": "noticias-img/9968.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9968",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/d6a28d8c6a2758cd85aaa69f825af0e9pirotecnia.jpeg"
-  },
-  {
-   "id": 9967,
-   "titulo": "Cena a la canasta para despedir el año junto a los adultos mayores",
-   "fecha": "14/12/26",
-   "imagen": "noticias-img/9967.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9967",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/4449b36a8ed4c24cade8f5194b55f86bcena.jpeg"
-  },
-  {
-   "id": 9966,
-   "titulo": "Muestra del taller de arte inclusivo 2026",
-   "fecha": "14/12/26",
-   "imagen": "noticias-img/9966.png",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9966",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/bbe174351c8b24f7cc3236ffef8076e0arte inclusivo.png"
   }
  ]
 }
