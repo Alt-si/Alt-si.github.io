@@ -1,7 +1,47 @@
 {
- "actualizado": "2026-12-17T19:44:57Z",
+ "actualizado": "2026-12-18T17:42:55Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9988,
+   "titulo": "Día del policía: gentile participó del acto protocolar en pehuajó",
+   "fecha": "18/12/26",
+   "imagen": "http://www.9dejulio.gov.ar/images/uploads/682e6ee3b96dd5bd7929c97e7366b559policía (1).jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9988",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/682e6ee3b96dd5bd7929c97e7366b559policía (1).jpeg"
+  },
+  {
+   "id": 9987,
+   "titulo": "34 alumnos completaron la diplomatura en gestión y procesos industriales",
+   "fecha": "18/12/26",
+   "imagen": "noticias-img/9987.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9987",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/74f87642cb2249da4917941f3286d8f4procesos industriales (3).jpeg"
+  },
+  {
+   "id": 9986,
+   "titulo": "Naón: avanza el ordenamiento catastral y urbano en las localidades del partido",
+   "fecha": "18/12/26",
+   "imagen": "noticias-img/9986.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9986",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e02bf4fe67c9b432a72da272aaa39a32ordenamiento localidades.jpeg"
+  },
+  {
+   "id": 9985,
+   "titulo": "Papá noel recibirá las cartas de los niños en plaza belgrano",
+   "fecha": "18/12/26",
+   "imagen": "http://www.9dejulio.gov.ar/images/uploads/0705e0baae97664c307f958a5a6cdcf1papá noel.jpg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9985",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0705e0baae97664c307f958a5a6cdcf1papá noel.jpg"
+  },
+  {
+   "id": 9984,
+   "titulo": "Gentile recibió a la escuela municipal de taekwondo",
+   "fecha": "18/12/26",
+   "imagen": "noticias-img/9984.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9984",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/ec0fe17780b1772d04e6d81493b84019taekwondo (2).jpeg"
+  },
   {
    "id": 9983,
    "titulo": "El taller inclusivo de artes plásticas cerró el año",
@@ -57,46 +97,6 @@
    "imagen": "noticias-img/9977.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9977",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/edfe444da86b2278281d3e2be203fac8estafas.jpeg"
-  },
-  {
-   "id": 9976,
-   "titulo": "Grata cena a la canasta con los adultos mayores",
-   "fecha": "16/12/26",
-   "imagen": "noticias-img/9976.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9976",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/fd392d2e37bbd8db8e2f85a47464c352CENA (1).jpeg"
-  },
-  {
-   "id": 9975,
-   "titulo": "Trabajos de bacheo en av. urquiza",
-   "fecha": "16/12/26",
-   "imagen": "noticias-img/9975.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9975",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/43680304d9566f0781845fdc030b48f0BACHEO URQUIZA.jpeg"
-  },
-  {
-   "id": 9974,
-   "titulo": "Intermitencias en el servicio de emergencias 911",
-   "fecha": "16/12/26",
-   "imagen": "noticias-img/9974.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9974",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/dfdce45b9e445412051176ecf8d1508d911.jpeg"
-  },
-  {
-   "id": 9973,
-   "titulo": "Acompañamiento municipal a instituciones de dudignac",
-   "fecha": "16/12/26",
-   "imagen": "noticias-img/9973.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9973",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/9f49811d4f339cdf02967c9e25f07339RELACIONES CON LA COMUNIDAD (2).jpeg"
-  },
-  {
-   "id": 9972,
-   "titulo": "La municipalidad habilitó un formulario digital para realizar reclamos bromatológicos",
-   "fecha": "15/12/26",
-   "imagen": "http://www.9dejulio.gov.ar/images/uploads/fc83e013720d791ef46d8ad0845e6953reclamos bromatología.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9972",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/fc83e013720d791ef46d8ad0845e6953reclamos bromatología.jpeg"
   }
  ]
 }
