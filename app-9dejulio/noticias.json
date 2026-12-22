@@ -1,7 +1,15 @@
 {
- "actualizado": "2026-12-18T17:42:55Z",
+ "actualizado": "2026-12-22T11:32:24Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9989,
+   "titulo": "Emotivo reconocimiento a empleados municipales que se acogieron a los beneficios jubilatorios",
+   "fecha": "21/12/26",
+   "imagen": "noticias-img/9989.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9989",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/ee678275062272113ba45e1d9baeccc7e210c870-9dcc-4006-bc1c-7e4d7b8595cf.jpeg"
+  },
   {
    "id": 9988,
    "titulo": "Día del policía: gentile participó del acto protocolar en pehuajó",
@@ -89,14 +97,6 @@
    "imagen": "http://www.9dejulio.gov.ar/images/uploads/68f18e20835d237cb0ecf77e0f1d4bf6cierre aeróbico (2).jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9978",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/68f18e20835d237cb0ecf77e0f1d4bf6cierre aeróbico (2).jpeg"
-  },
-  {
-   "id": 9977,
-   "titulo": "Advierten por nuevas modalidades de fraudes telefónicos",
-   "fecha": "16/12/26",
-   "imagen": "noticias-img/9977.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9977",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/edfe444da86b2278281d3e2be203fac8estafas.jpeg"
   }
  ]
 }
