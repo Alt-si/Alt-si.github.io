@@ -1,7 +1,63 @@
 {
- "actualizado": "2026-12-22T11:32:24Z",
+ "actualizado": "2026-12-23T14:53:09Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9996,
+   "titulo": "Papá noel recibió las cartas de los chicos en plaza belgrano",
+   "fecha": "23/12/26",
+   "imagen": "http://www.9dejulio.gov.ar/images/uploads/fe63a19aed9ea15752697bbd5c4bed9apapá noel (2).jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9996",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/fe63a19aed9ea15752697bbd5c4bed9apapá noel (2).jpeg"
+  },
+  {
+   "id": 9995,
+   "titulo": "Bomberos voluntarios incorporó nuevos integrantes a su cuerpo activo",
+   "fecha": "23/12/26",
+   "imagen": "noticias-img/9995.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9995",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/159f73b1b568c15f6ca0c67d4f792cdcbomberos (2).jpeg"
+  },
+  {
+   "id": 9994,
+   "titulo": "Controles por comercialización de pirotecnia",
+   "fecha": "23/12/26",
+   "imagen": "noticias-img/9994.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9994",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/1f3f50ca6630d856964b4655f008aebfpirotecnia control (2).jpeg"
+  },
+  {
+   "id": 9993,
+   "titulo": "Restricciones en la recolección de residuos",
+   "fecha": "23/12/26",
+   "imagen": "noticias-img/9993.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9993",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e6d670322830710ecb553bad4fa6f112residuos.jpeg"
+  },
+  {
+   "id": 9992,
+   "titulo": "Pirotecnia sonora: se apela a la conciencia y la responsabilidad de los vecinos",
+   "fecha": "23/12/26",
+   "imagen": "noticias-img/9992.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9992",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/841b52096092e4684e7150cc2d0985e2pirotecnia uso (1).jpeg"
+  },
+  {
+   "id": 9991,
+   "titulo": "Regirá asueto administrativo municipal",
+   "fecha": "23/12/26",
+   "imagen": "noticias-img/9991.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9991",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/86f4f3bfa5aac39eb820d9d61a3f4634asueto.jpeg"
+  },
+  {
+   "id": 9990,
+   "titulo": "Nueva edición de los 5k nocturnos del club atlético 9 de julio",
+   "fecha": "23/12/26",
+   "imagen": "noticias-img/9990.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9990",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/4ccd9511c43ee3d995007195e211cc595 k nocturnos.jpeg"
+  },
   {
    "id": 9989,
    "titulo": "Emotivo reconocimiento a empleados municipales que se acogieron a los beneficios jubilatorios",
@@ -41,62 +97,6 @@
    "imagen": "http://www.9dejulio.gov.ar/images/uploads/0705e0baae97664c307f958a5a6cdcf1papá noel.jpg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9985",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0705e0baae97664c307f958a5a6cdcf1papá noel.jpg"
-  },
-  {
-   "id": 9984,
-   "titulo": "Gentile recibió a la escuela municipal de taekwondo",
-   "fecha": "18/12/26",
-   "imagen": "noticias-img/9984.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9984",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/ec0fe17780b1772d04e6d81493b84019taekwondo (2).jpeg"
-  },
-  {
-   "id": 9983,
-   "titulo": "El taller inclusivo de artes plásticas cerró el año",
-   "fecha": "17/12/26",
-   "imagen": "noticias-img/9983.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9983",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/975868e5c7e18fc6932d19bda9b5eeectaller inclusivo cierre (5).jpeg"
-  },
-  {
-   "id": 9982,
-   "titulo": "Se recuerda la vigencia de la ordenanza que establece multas y clausuras",
-   "fecha": "17/12/26",
-   "imagen": "noticias-img/9982.jpg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9982",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/17b6b041eff3364dc60ea93c32d576b9fiestas privadas.jpg"
-  },
-  {
-   "id": 9981,
-   "titulo": "Jornada de fortalecimiento productivo y sanidad para productores tamberos y porcinos",
-   "fecha": "16/12/26",
-   "imagen": "noticias-img/9981.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9981",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/6c1e397ef18ea0a664be0069d8a1c6cajornada tambera.jpeg"
-  },
-  {
-   "id": 9980,
-   "titulo": "Cortes y desvíos de tránsito",
-   "fecha": "17/12/26",
-   "imagen": "http://www.9dejulio.gov.ar/images/uploads/7d2a438065dcddb978b83d24e05c5d92cortes de tránsito.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9980",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/7d2a438065dcddb978b83d24e05c5d92cortes de tránsito.jpeg"
-  },
-  {
-   "id": 9979,
-   "titulo": "Entrega de diplomas del centro de formación profesional n° 401",
-   "fecha": "17/12/26",
-   "imagen": "noticias-img/9979.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9979",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/1390763b2ae8c4c67d326535acfc441bdiplomas cfp (3).jpeg"
-  },
-  {
-   "id": 9978,
-   "titulo": "El provincial cerró el año con una jornada recreativa y de encuentro",
-   "fecha": "17/12/26",
-   "imagen": "http://www.9dejulio.gov.ar/images/uploads/68f18e20835d237cb0ecf77e0f1d4bf6cierre aeróbico (2).jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9978",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/68f18e20835d237cb0ecf77e0f1d4bf6cierre aeróbico (2).jpeg"
   }
  ]
 }
