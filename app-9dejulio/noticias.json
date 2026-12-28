@@ -1,7 +1,15 @@
 {
- "actualizado": "2026-12-23T14:53:09Z",
+ "actualizado": "2026-12-28T17:45:04Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 9997,
+   "titulo": "Alacranes: cómo reconocer los ejemplares peligrosos y prevenir picaduras",
+   "fecha": "28/12/26",
+   "imagen": "noticias-img/9997.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9997",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/6b12e24e807cb2b539aa73af23f1fb00alacranes.jpeg"
+  },
   {
    "id": 9996,
    "titulo": "Papá noel recibió las cartas de los chicos en plaza belgrano",
@@ -89,14 +97,6 @@
    "imagen": "noticias-img/9986.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9986",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e02bf4fe67c9b432a72da272aaa39a32ordenamiento localidades.jpeg"
-  },
-  {
-   "id": 9985,
-   "titulo": "Papá noel recibirá las cartas de los niños en plaza belgrano",
-   "fecha": "18/12/26",
-   "imagen": "http://www.9dejulio.gov.ar/images/uploads/0705e0baae97664c307f958a5a6cdcf1papá noel.jpg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9985",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/0705e0baae97664c307f958a5a6cdcf1papá noel.jpg"
   }
  ]
 }
