@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-12-28T17:45:04Z",
+ "actualizado": "2026-12-29T17:58:37Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 10000,
+   "titulo": "En nueve de julio se reciclaron 472 toneladas de residuos",
+   "fecha": "29/12/26",
+   "imagen": "noticias-img/10000.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=10000",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/bf2b07b0660fad2c0be16cd4cce187fbreciclado.jpeg"
+  },
+  {
+   "id": 9999,
+   "titulo": "Se inician las actividades acuáticas de verano para personas con discapacidad",
+   "fecha": "29/12/26",
+   "imagen": "noticias-img/9999.jpg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9999",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/9ae5eafa88d79c643a0e92ef88b7e5afprograma.jpg"
+  },
+  {
+   "id": 9998,
+   "titulo": "Se abre la convocatoria 2027",
+   "fecha": "29/12/26",
+   "imagen": "noticias-img/9998.png",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9998",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/a70e4382f37f9cb9617005efd771498dconvocatoria terrminal.png"
+  },
   {
    "id": 9997,
    "titulo": "Alacranes: cómo reconocer los ejemplares peligrosos y prevenir picaduras",
@@ -73,30 +97,6 @@
    "imagen": "noticias-img/9989.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9989",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/ee678275062272113ba45e1d9baeccc7e210c870-9dcc-4006-bc1c-7e4d7b8595cf.jpeg"
-  },
-  {
-   "id": 9988,
-   "titulo": "Día del policía: gentile participó del acto protocolar en pehuajó",
-   "fecha": "18/12/26",
-   "imagen": "http://www.9dejulio.gov.ar/images/uploads/682e6ee3b96dd5bd7929c97e7366b559policía (1).jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9988",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/682e6ee3b96dd5bd7929c97e7366b559policía (1).jpeg"
-  },
-  {
-   "id": 9987,
-   "titulo": "34 alumnos completaron la diplomatura en gestión y procesos industriales",
-   "fecha": "18/12/26",
-   "imagen": "noticias-img/9987.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9987",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/74f87642cb2249da4917941f3286d8f4procesos industriales (3).jpeg"
-  },
-  {
-   "id": 9986,
-   "titulo": "Naón: avanza el ordenamiento catastral y urbano en las localidades del partido",
-   "fecha": "18/12/26",
-   "imagen": "noticias-img/9986.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9986",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e02bf4fe67c9b432a72da272aaa39a32ordenamiento localidades.jpeg"
   }
  ]
 }
