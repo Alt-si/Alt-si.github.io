@@ -1,7 +1,55 @@
 {
- "actualizado": "2026-12-29T17:58:37Z",
+ "actualizado": "2026-12-30T15:05:03Z",
  "fuente": "https://www.9dejulio.gov.ar/index.php",
  "noticias": [
+  {
+   "id": 10006,
+   "titulo": "Modificación en el cronograma de recolección de reciclado",
+   "fecha": "30/12/26",
+   "imagen": "noticias-img/10006.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=10006",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/7d93b68a45c7f0da5de51a50d528c3a4cambios reciclables.jpeg"
+  },
+  {
+   "id": 10005,
+   "titulo": "Música al atardecer: tres encuentros para disfrutar del verano en la estación",
+   "fecha": "30/12/26",
+   "imagen": "noticias-img/10005.png",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=10005",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/645d9f09752dee056527cb6afc0534e9djs.png"
+  },
+  {
+   "id": 10004,
+   "titulo": "Restricciones en la recolección de residuos",
+   "fecha": "30/12/26",
+   "imagen": "noticias-img/10004.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=10004",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/69222fcb3911303532a073fa3492d47fresiduos.jpeg"
+  },
+  {
+   "id": 10003,
+   "titulo": "Pirotecnia sonora: se apela a la conciencia y la responsabilidad de los vecinos",
+   "fecha": "30/12/26",
+   "imagen": "noticias-img/10003.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=10003",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e552e52113b472bfae8d0ae21bc58490pirotecnia uso (1).jpeg"
+  },
+  {
+   "id": 10002,
+   "titulo": "Regirá asueto administrativo municipal",
+   "fecha": "30/12/26",
+   "imagen": "noticias-img/10002.jpeg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=10002",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/f52f288cda2f0bc738250ae1305cb7d6asueto.jpeg"
+  },
+  {
+   "id": 10001,
+   "titulo": "Se recuerda la vigencia de la ordenanza que establece multas y clausuras",
+   "fecha": "30/12/26",
+   "imagen": "noticias-img/10001.jpg",
+   "link": "https://www.9dejulio.gov.ar/noticia.php?id=10001",
+   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/964b94a9f9a22b263d894308c9e54c5dfiestas privadas.jpg"
+  },
   {
    "id": 10000,
    "titulo": "En nueve de julio se reciclaron 472 toneladas de residuos",
@@ -49,54 +97,6 @@
    "imagen": "noticias-img/9995.jpeg",
    "link": "https://www.9dejulio.gov.ar/noticia.php?id=9995",
    "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/159f73b1b568c15f6ca0c67d4f792cdcbomberos (2).jpeg"
-  },
-  {
-   "id": 9994,
-   "titulo": "Controles por comercialización de pirotecnia",
-   "fecha": "23/12/26",
-   "imagen": "noticias-img/9994.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9994",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/1f3f50ca6630d856964b4655f008aebfpirotecnia control (2).jpeg"
-  },
-  {
-   "id": 9993,
-   "titulo": "Restricciones en la recolección de residuos",
-   "fecha": "23/12/26",
-   "imagen": "noticias-img/9993.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9993",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/e6d670322830710ecb553bad4fa6f112residuos.jpeg"
-  },
-  {
-   "id": 9992,
-   "titulo": "Pirotecnia sonora: se apela a la conciencia y la responsabilidad de los vecinos",
-   "fecha": "23/12/26",
-   "imagen": "noticias-img/9992.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9992",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/841b52096092e4684e7150cc2d0985e2pirotecnia uso (1).jpeg"
-  },
-  {
-   "id": 9991,
-   "titulo": "Regirá asueto administrativo municipal",
-   "fecha": "23/12/26",
-   "imagen": "noticias-img/9991.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9991",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/86f4f3bfa5aac39eb820d9d61a3f4634asueto.jpeg"
-  },
-  {
-   "id": 9990,
-   "titulo": "Nueva edición de los 5k nocturnos del club atlético 9 de julio",
-   "fecha": "23/12/26",
-   "imagen": "noticias-img/9990.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9990",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/4ccd9511c43ee3d995007195e211cc595 k nocturnos.jpeg"
-  },
-  {
-   "id": 9989,
-   "titulo": "Emotivo reconocimiento a empleados municipales que se acogieron a los beneficios jubilatorios",
-   "fecha": "21/12/26",
-   "imagen": "noticias-img/9989.jpeg",
-   "link": "https://www.9dejulio.gov.ar/noticia.php?id=9989",
-   "imagen_original": "https://www.9dejulio.gov.ar/images/uploads/ee678275062272113ba45e1d9baeccc7e210c870-9dcc-4006-bc1c-7e4d7b8595cf.jpeg"
   }
  ]
 }
